@@ -2,7 +2,7 @@ Welcome to the api_documentation_writing_sample wiki!
 
 This is a technical writing documentation portfolio.
 
-##Introduction
+## Introduction
  -> What is Stripe; What is this API about;
 
 
